@@ -6,7 +6,7 @@ void buatPost({required int id, required String judul, String? kategori}) {
 void main() {
   // Wajib diisi, tapi urutan boleh dibalik
   buatPost(judul: 'Materi Dart', id: 1); 
-
-  // Jika salah satu tidak diisi, akan terjadi ERROR!
+ 
+  // Jika sala  h satu tidak diisi, akan terjadi ERROR!
   // buatPost(judul: 'Materi Dart'); // ERROR: 'id' tidak diisi
 }
